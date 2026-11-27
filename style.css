@@ -96,4 +96,4 @@ button,.btn,.open-btn{touch-action:manipulation}
 .facts [hidden]{display:none}
 .krow{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .krow .k{min-width:0}
-.grp{flex:none;background:var(--orange);color:#39271C;font-weight:800;letter-spacing:1.5px;font-size:clamp(15px,4.6vw,19px);border-radius:999px;padding:6px 18px;box-shadow:0 3px 0 #805029;white-space:nowrap}
+.grp{flex:none;background:var(--orange);color:#39271C;font-weight:800;letter-spacing:1.5px;font-size:clamp(13px,3.8vw,15px);border-radius:999px;padding:4px 14px;box-shadow:0 3px 0 #805029;white-space:nowrap}
