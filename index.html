@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You’re invited — Triply</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="stage on" id="cover">
+  <img class="lg logo" alt="Triply">
+  <h1>Pack for your next campout.</h1>
+  <p>You’re invited. Open the suitcase and pack it your way.</p>
+  <input class="name" id="nameIn" maxlength="22" placeholder="Your name (optional)" autocomplete="off">
+  <div class="case" id="bigcase"><button class="open-btn" id="openBtn">Open suitcase ↗</button></div>
+</section>
+
+<section class="stage" id="pack">
+  <div class="packtop">
+    <div class="mini case open" id="minibag"><div class="inside" id="inside"></div></div>
+    <div class="packbar"><span id="pcount">Pick your items</span><button class="btn or" id="zip" disabled>Close suitcase</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="stage" id="invite">
+  <div class="pass">
+    <div class="band"><span>BOARDING PASS</span><img class="lg" alt="Triply"></div>
+    <div class="hero"></div>
+    <div class="pb">
+      <div class="krow"><div class="k" id="who"></div><span class="grp" id="grp"></span></div>
+      <h2 id="title"></h2>
+      <p id="desc"></p>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <div class="cut"></div>
+    <div class="facts">
+      <div><small>DATE</small><b id="fDate"></b></div>
+      <div><small>TIME</small><b id="fTime"></b></div>
+      <div class="wide"><small>LOCATION</small><b id="fPlace"></b></div>
+      <div class="wide"><small>CLOSING CEREMONY</small><b id="fClosing"></b></div>
+    </div>
+    <div class="bar"></div>
+    <div class="cta"><button class="btn or" id="rsvp">I’ll be there</button><div class="thanks" id="thanks" hidden></div></div>
+  </div>
+  <button class="skip" id="again">Repack my bag</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
