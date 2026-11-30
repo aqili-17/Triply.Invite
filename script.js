@@ -4,7 +4,7 @@ var EVENT = {
   group: "64",
   desc: "Come see our project, and don’t forget to vote for us!",
   date: "December 2, 2026",
-  time: "",   // add a time here if you want it on the invitation, for example "6:00 PM"
+  time: "9:00am - 3:00pm",  
   place: "Female Students’ Lobby",
   closing: "Main Theater, Building 26",
   thanks: "We’re so excited to see you there!"
