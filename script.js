@@ -1,7 +1,7 @@
 /* ===== EDIT THIS PART ONLY ===== */
 var EVENT = {
   title: "IT FAIR – Triply Project",
-  group: "19",
+  group: "64",
   desc: "Come see our project, and don’t forget to vote for us!",
   date: "December 2, 2026",
   time: "",   // add a time here if you want it on the invitation, for example "6:00 PM"
